@@ -1,4 +1,5 @@
 import time
+from typing import Optional
 from groq import Groq
 from rich.console import Console
 from rich.panel import Panel
@@ -43,7 +44,7 @@ def validate_groq_key(api_key: str) -> bool:
         return False
 
 
-def setup_api_key(lang: str) -> str | None:
+def setup_api_key(lang: str) -> Optional[str]:
     console.print()
     console.print(f"[bold]{t('step_key', lang)}[/bold]")
     _divider()
