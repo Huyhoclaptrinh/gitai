@@ -44,7 +44,7 @@
 ### 🪟 Windows
 
 ```bash
-git clone https://github.com/your-username/gitai
+git clone https://github.com/Huyhoclaptrinh/gitai
 cd gitai
 pip install -e .
 ```
@@ -61,7 +61,7 @@ brew install pipx
 pipx ensurepath
 
 # Step 2 — Restart your terminal, then run / Bước 2 — Khởi động lại terminal, sau đó chạy:
-git clone https://github.com/your-username/gitai
+git clone https://github.com/Huyhoclaptrinh/gitai
 cd gitai
 pipx install -e .
 ```
