@@ -50,6 +50,17 @@ STRINGS = {
             "Chạy lại gitai để thiết lập lần đầu nhé!"
         ),
         "setup_cancelled": "Đã huỷ. Chạy lại gitai bất cứ lúc nào để thiết lập nhé!",
+        "user_prompt": "🤖 Bạn muốn làm gì? ",
+        "ai_thinking": "⏳ Đang suy nghĩ...",
+        "ai_suggest": "💡 Gợi ý:",
+        "confirm_exec": "Chạy lệnh này không? (y/n, hoặc gõ thắc mắc/yêu cầu thay đổi): ",
+        "executing": "🚀 Đang thực thi...",
+        "no_command": "❌ Không tạo được lệnh phù hợp. Hãy thử mô tả kỹ hơn nhé!",
+        "error_occurred": "⚠️ Có lỗi xảy ra trong quá trình chạy lệnh.",
+        "analyzing_error": "🔍 Đang phân tích lỗi...",
+        "fix_suggest": "🛠 Gợi ý sửa lỗi:",
+        "confirm_fix": "Chạy bản vá lỗi này không? (y/n): ",
+        "fix_aborted": "Đã huỷ tự động sửa lỗi.",
     },
 
     "en": {
@@ -101,6 +112,17 @@ STRINGS = {
             "Run gitai again to complete setup!"
         ),
         "setup_cancelled": "Cancelled. Run gitai anytime to set up!",
+        "user_prompt": "🤖 What would you like to do? ",
+        "ai_thinking": "⏳ Thinking...",
+        "ai_suggest": "💡 Suggestion:",
+        "confirm_exec": "Execute this command? (y/n, or type your feedback/questions): ",
+        "executing": "🚀 Executing...",
+        "no_command": "❌ I couldn't generate a valid command. Please be more specific!",
+        "error_occurred": "⚠️ An error occurred while executing.",
+        "analyzing_error": "🔍 Analyzing the error...",
+        "fix_suggest": "🛠 Auto-Fix Suggestion:",
+        "confirm_fix": "Execute this fix? (y/n): ",
+        "fix_aborted": "Auto-fix aborted.",
     },
 }
 
